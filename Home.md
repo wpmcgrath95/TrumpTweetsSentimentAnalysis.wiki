@@ -1,4 +1,4 @@
-##Welcome to the TrumpTweetsSentimentAnalysis wiki!
+# Welcome to the TrumpTweetsSentimentAnalysis wiki!
 
-My name is Will McGrath and this is my final for BDA 696 Fall 2020. 
+![Donald](https://www.theolivepress.es/wp-content/uploads/2017/07/Donald-Trump.jpg)
 
