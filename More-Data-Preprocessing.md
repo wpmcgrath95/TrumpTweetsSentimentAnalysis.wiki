@@ -1,7 +1,7 @@
 ## Encoding 
 
 As part of the data processing, I encoded __two categorical predictors__: 
-> Note: I will go into more details on the next page.
+> Note: I will go into more details later on
    - **topic** = _5 topics_ that I gathered from my Latent Dirichlet Allocation ([LDA](https://medium.com/@yanlinc/how-to-build-a-lda-topic-model-using-from-text-601cdcbfd3a6)) model
       - News/Fox News/CNN, 
       - Trump/Great/President
